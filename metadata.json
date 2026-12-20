@@ -1,0 +1,6 @@
+{
+  "name": "DeviceTrack",
+  "description": "Phone and IoT monitoring system for consented device visibility, live tracking, and fleet diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
